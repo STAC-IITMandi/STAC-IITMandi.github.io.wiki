@@ -1,5 +1,4 @@
-How to Contribute
-=================
+These instructions must be strictly followed! 
 
 1) Fork this repository to your github account.
 2) Clone the forked repository. 
